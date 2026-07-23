@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jboss-deployment-structure>
+    <deployment>
+        <exclusions>
+            <module name="io.netty" />
+            <module name="io.netty.buffer" />
+            <module name="io.netty.codec" />
+            <module name="io.netty.codec-http" />
+            <module name="io.netty.common" />
+            <module name="io.netty.handler" />
+            <module name="io.netty.handler-proxy" />
+            <module name="io.netty.resolver" />
+            <module name="io.netty.transport" />
+            <module name="io.netty.transport-native-epoll" />
+            <module name="io.netty.transport-native-unix-common" />
+            <module name="io.netty.transport-classes-epoll" />
+            <module name="com.fasterxml.jackson.core" />
+            <module name="com.fasterxml.jackson.databind" />
+            <module name="com.fasterxml.jackson.core.jackson-databind" />
+            <module name="com.fasterxml.jackson.core.jackson-core" />
+            <module name="com.fasterxml.jackson.core.jackson-annotations" />
+            <module name="org.apache.commons.lang3" />
+            <module name="org.apache.commons.pool2" />
+            <module name="com.google.protobuf" />
+            <module name="org.slf4j" />
+        </exclusions>
+    </deployment>
+</jboss-deployment-structure>
